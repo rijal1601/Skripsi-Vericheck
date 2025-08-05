@@ -1,0 +1,2 @@
+# Skripsi-Vericheck
+skripsi gue
